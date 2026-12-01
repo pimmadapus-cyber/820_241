@@ -1,0 +1,1364 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ระบบลงทะเบียนผู้ประกอบการ - Registration Database</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>DFT ระบบลงทะเบียนผู้ประกอบการ (Registration Database)</h1>
+        <p>Department of Foreign Trade</p>
+        <nav>
+            <a href="#">หน้าหลัก/Home</a> |
+            <a href="#">ลงทะเบียน Username กลาง/Register Member</a> |
+            <a href="#">บริการจากกรม/DFT e-Services</a> |
+            <a href="#">ประกาศ</a> |
+            <a href="#">ข้อมูลและดาวน์โหลด/Information &amp; Download</a> |
+            <a href="#">Login</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <h2>ลงทะเบียน Username กลาง/Register Member</h2>
+
+    <form action="#" method="post">
+        <fieldset>
+            <legend>ข้อมูลบุคคลธรรมดา / Individual Person Profile</legend>
+
+            <p>
+                <label for="title_th">ชื่อ(ไทย) / First name (Thai):</label><br>
+                <select id="title_th" name="title_th">
+                    <option value="นาย">นาย</option>
+                    <option value="นาง">นาง</option>
+                    <option value="นางสาว">นางสาว</option>
+                </select>
+                <input type="text" id="fname_th" name="fname_th" required>
+            </p>
+
+            <p>
+                <label for="lname_th">นามสกุล / Last name (Thai):</label><br>
+                <input type="text" id="lname_th" name="lname_th" required>
+            </p>
+
+            <p>
+                <label for="title_en">ชื่อ (ภาษาอังกฤษ) / First name (English):</label><br>
+                <select id="title_en" name="title_en">
+                    <option value="MR.">MR.</option>
+                    <option value="MRS.">MRS.</option>
+                    <option value="MISS">MISS</option>
+                </select>
+                <input type="text" id="fname_en" name="fname_en" required>
+            </p>
+
+            <p>
+                <label for="lname_en">นามสกุล (ภาษาอังกฤษ) / Last name (English):</label><br>
+                <input type="text" id="lname_en" name="lname_en" required>
+            </p>
+
+            <p>
+                <label for="nationality">สัญชาติ / Nationality:</label><br>
+                <input type="text" id="nationality" name="nationality" required>
+            </p>
+
+            <p>
+                ประเภทบัตรประจำตัว / Identification Type:<br>
+                <input type="radio" id="id_thai" name="id_type" value="thai_id" checked>
+                <label for="id_thai">บัตรประจำตัวประชาชน/Thai Citizen ID Card</label><br>
+
+                <input type="radio" id="id_alien" name="id_type" value="alien_id">
+                <label for="id_alien">ใบสำคัญประจำตัวคนต่างด้าว/ Alien ID Card</label><br>
+
+                <input type="radio" id="id_passport" name="id_type" value="passport">
+                <label for="id_passport">หนังสือเดินทาง/Passport</label>
+            </p>
+
+            <p>
+                <label for="country">ประเทศ / Country:</label><br>
+                <select id="country" name="country">
+                    <option value="THAILAND" selected>THAILAND</option>
+                    <option value="OTHER">OTHER</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="id_card_no">หมายเลขบัตร / ID Card No.:</label><br>
+                <input type="text" id="id_card_no" name="id_card_no" maxlength="13" required>
+            </p>
+
+            <p>
+                <label for="dob">วันเดือนปีเกิด / Date of birth:</label><br>
+                <input type="date" id="dob" name="dob" required>
+            </p>
+
+            <p>
+                <label for="issuing_date">วันที่ออกบัตร / Issuing Date:</label><br>
+                <input type="date" id="issuing_date" name="issuing_date" required>
+            </p>
+
+            <p>
+                <label for="expiry_date">วันที่หมดอายุ / Expiry date:</label><br>
+                <input type="date" id="expiry_date" name="expiry_date">
+                <input type="checkbox" id="not_expired" name="not_expired" value="1">
+                <label for="not_expired">บัตรตลอดชีพ/Not expired</label>
+            </p>
+
+            <p>
+                <label for="province">จังหวัด ที่ออกบัตร / Issuing Province:</label><br>
+                <select id="province" name="province" required>
+                    <option value="">-- Select --</option>
+                    <option value="กระบี่">กระบี่</option>
+                    <option value="กรุงเทพมหานคร">กรุงเทพมหานคร</option>
+                    <option value="กาญจนบุรี">กาญจนบุรี</option>
+                    <option value="กาฬสินธุ์">กาฬสินธุ์</option>
+                    <option value="กำแพงเพชร">กำแพงเพชร</option>
+                    <option value="ขอนแก่น">ขอนแก่น</option>
+                    <option value="จันทบุรี">จันทบุรี</option>
+                    <option value="ฉะเชิงเทรา">ฉะเชิงเทรา</option>
+                    <option value="ชลบุรี">ชลบุรี</option>
+                    <option value="ชัยนาท">ชัยนาท</option>
+                    <option value="ชัยภูมิ">ชัยภูมิ</option>
+                    <option value="ชุมพร">ชุมพร</option>
+                    <option value="เชียงราย">เชียงราย</option>
+                    <option value="เชียงใหม่">เชียงใหม่</option>
+                    <option value="ตรัง">ตรัง</option>
+                    <option value="ตราด">ตราด</option>
+                    <option value="ตาก">ตาก</option>
+                    <option value="นครนายก">นครนายก</option>
+                    <option value="นครปฐม">นครปฐม</option>
+                    <option value="นครพนม">นครพนม</option>
+                    <option value="นครราชสีมา">นครราชสีมา</option>
+                    <option value="นครศรีธรรมราช">นครศรีธรรมราช</option>
+                    <option value="นครสวรรค์">นครสวรรค์</option>
+                    <option value="นนทบุรี">นนทบุรี</option>
+                    <option value="นราธิวาส">นราธิวาส</option>
+                    <option value="น่าน">น่าน</option>
+                    <option value="บึงกาฬ">บึงกาฬ</option>
+                    <option value="บุรีรัมย์">บุรีรัมย์</option>
+                    <option value="ปทุมธานี">ปทุมธานี</option>
+                    <option value="ประจวบคีรีขันธ์">ประจวบคีรีขันธ์</option>
+                    <option value="ปราจีนบุรี">ปราจีนบุรี</option>
+                    <option value="ปัตตานี">ปัตตานี</option>
+                    <option value="พระนครศรีอยุธยา">พระนครศรีอยุธยา</option>
+                    <option value="พะเยา">พะเยา</option>
+                    <option value="พังงา">พังงา</option>
+                    <option value="พัทลุง">พัทลุง</option>
+                    <option value="พิจิตร">พิจิตร</option>
+                    <option value="พิษณุโลก">พิษณุโลก</option>
+                    <option value="เพชรบุรี">เพชรบุรี</option>
+                    <option value="เพชรบูรณ์">เพชรบูรณ์</option>
+                    <option value="แพร่">แพร่</option>
+                    <option value="ภูเก็ต">ภูเก็ต</option>
+                    <option value="มหาสารคาม">มหาสารคาม</option>
+                    <option value="มุกดาหาร">มุกดาหาร</option>
+                    <option value="แม่ฮ่องสอน">แม่ฮ่องสอน</option>
+                    <option value="ยโสธร">ยโสธร</option>
+                    <option value="ยะลา">ยะลา</option>
+                    <option value="ร้อยเอ็ด">ร้อยเอ็ด</option>
+                    <option value="ระนอง">ระนอง</option>
+                    <option value="ระยอง">ระยอง</option>
+                    <option value="ราชบุรี">ราชบุรี</option>
+                    <option value="ลพบุรี">ลพบุรี</option>
+                    <option value="ลำปาง">ลำปาง</option>
+                    <option value="ลำพูน">ลำพูน</option>
+                    <option value="เลย">เลย</option>
+                    <option value="ศรีสะเกษ">ศรีสะเกษ</option>
+                    <option value="สกลนคร">สกลนคร</option>
+                    <option value="สงขลา">สงขลา</option>
+                    <option value="สตูล">สตูล</option>
+                    <option value="สมุทรปราการ">สมุทรปราการ</option>
+                    <option value="สมุทรสงคราม">สมุทรสงคราม</option>
+                    <option value="สมุทรสาคร">สมุทรสาคร</option>
+                    <option value="สระแก้ว">สระแก้ว</option>
+                    <option value="สระบุรี">สระบุรี</option>
+                    <option value="สิงห์บุรี">สิงห์บุรี</option>
+                    <option value="สุโขทัย">สุโขทัย</option>
+                    <option value="สุพรรณบุรี">สุพรรณบุรี</option>
+                    <option value="สุราษฎร์ธานี">สุราษฎร์ธานี</option>
+                    <option value="สุรินทร์">สุรินทร์</option>
+                    <option value="หนองคาย">หนองคาย</option>
+                    <option value="หนองบัวลำภู">หนองบัวลำภู</option>
+                    <option value="อ่างทอง">อ่างทอง</option>
+                    <option value="อำนาจเจริญ">อำนาจเจริญ</option>
+                    <option value="อุดรธานี">อุดรธานี</option>
+                    <option value="อุตรดิตถ์">อุตรดิตถ์</option>
+                    <option value="อุทัยธานี">อุทัยธานี</option>
+                    <option value="อุบลราชธานี">อุบลราชธานี</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="district">อำเภอ/เขต ที่ออกบัตร / Issuing District:</label><br>
+                <select id="district" name="district" required>
+                    <option value="">-- Select --</option>
+
+                    <optgroup label="กรุงเทพมหานคร">
+                        <option value="พระนคร">เขตพระนคร</option>
+                        <option value="ดุสิต">เขตดุสิต</option>
+                        <option value="หนองจอก">เขตหนองจอก</option>
+                        <option value="บางรัก">เขตบางรัก</option>
+                        <option value="บางเขน">เขตบางเขน</option>
+                        <option value="บางกะปิ">เขตบางกะปิ</option>
+                        <option value="ปทุมวัน">เขตปทุมวัน</option>
+                        <option value="ป้อมปราบศัตรูพ่าย">เขตป้อมปราบศัตรูพ่าย</option>
+                        <option value="พระโขนง">เขตพระโขนง</option>
+                        <option value="มีนบุรี">เขตมีนบุรี</option>
+                        <option value="ลาดกระบัง">เขตลาดกระบัง</option>
+                        <option value="ยานนาวา">เขตยานนาวา</option>
+                        <option value="สัมพันธวงศ์">เขตสัมพันธวงศ์</option>
+                        <option value="พญาไท">เขตพญาไท</option>
+                        <option value="ธนบุรี">เขตธนบุรี</option>
+                        <option value="บางกอกใหญ่">เขตบางกอกใหญ่</option>
+                        <option value="ห้วยขวาง">เขตห้วยขวาง</option>
+                        <option value="คลองสาน">เขตคลองสาน</option>
+                        <option value="ตลิ่งชัน">เขตตลิ่งชัน</option>
+                        <option value="บางกอกน้อย">เขตบางกอกน้อย</option>
+                        <option value="บางขุนเทียน">เขตบางขุนเทียน</option>
+                        <option value="ภาษีเจริญ">เขตภาษีเจริญ</option>
+                        <option value="หนองแขม">เขตหนองแขม</option>
+                        <option value="ราษฎร์บูรณะ">เขตราษฎร์บูรณะ</option>
+                        <option value="บางพลัด">เขตบางพลัด</option>
+                        <option value="ดินแดง">เขตดินแดง</option>
+                        <option value="บึงกุ่ม">เขตบึงกุ่ม</option>
+                        <option value="สาทร">เขตสาทร</option>
+                        <option value="บางซื่อ">เขตบางซื่อ</option>
+                        <option value="จตุจักร">เขตจตุจักร</option>
+                        <option value="บางคอแหลม">เขตบางคอแหลม</option>
+                        <option value="ประเวศ">เขตประเวศ</option>
+                        <option value="คลองเตย">เขตคลองเตย</option>
+                        <option value="สวนหลวง">เขตสวนหลวง</option>
+                        <option value="จอมทอง">เขตจอมทอง</option>
+                        <option value="ดอนเมือง">เขตดอนเมือง</option>
+                        <option value="ราชเทวี">เขตราชเทวี</option>
+                        <option value="ลาดพร้าว">เขตลาดพร้าว</option>
+                        <option value="วัฒนา">เขตวัฒนา</option>
+                        <option value="บางแค">เขตบางแค</option>
+                        <option value="หลักสี่">เขตหลักสี่</option>
+                        <option value="สายไหม">เขตสายไหม</option>
+                        <option value="คันนายาว">เขตคันนายาว</option>
+                        <option value="สะพานสูง">เขตสะพานสูง</option>
+                        <option value="วังทองหลาง">เขตวังทองหลาง</option>
+                        <option value="คลองสามวา">เขตคลองสามวา</option>
+                        <option value="บางนา">เขตบางนา</option>
+                        <option value="ทวีวัฒนา">เขตทวีวัฒนา</option>
+                        <option value="ทุ่งครุ">เขตทุ่งครุ</option>
+                        <option value="บางบอน">เขตบางบอน</option>
+                    </optgroup>
+
+                    <optgroup label="นครปฐม">
+                        <option value="เมืองนครปฐม">อำเภอเมืองนครปฐม</option>
+                        <option value="กำแพงแสน">อำเภอกำแพงแสน</option>
+                        <option value="นครชัยศรี">อำเภอนครชัยศรี</option>
+                        <option value="ดอนตูม">อำเภอดอนตูม</option>
+                        <option value="บางเลน">อำเภอบางเลน</option>
+                        <option value="สามพราน">อำเภอสามพราน</option>
+                        <option value="พุทธมณฑล">อำเภอพุทธมณฑล</option>
+                    </optgroup>
+
+                    <optgroup label="กระบี่">
+                        <option value="เมืองกระบี่">อำเภอเมืองกระบี่</option>
+                        <option value="เขาพนม">อำเภอเขาพนม</option>
+                        <option value="เกาะลันตา">อำเภอเกาะลันตา</option>
+                        <option value="คลองท่อม">อำเภอคลองท่อม</option>
+                        <option value="อ่าวลึก">อำเภออ่าวลึก</option>
+                        <option value="ปลายพระยา">อำเภอปลายพระยา</option>
+                        <option value="ลำทับ">อำเภอลำทับ</option>
+                        <option value="เหนือคลอง">อำเภอเหนือคลอง</option>
+                    </optgroup>
+
+                    <optgroup label="นนทบุรี">
+                        <option value="เมืองนนทบุรี">อำเภอเมืองนนทบุรี</option>
+                        <option value="บางกรวย">อำเภอบางกรวย</option>
+                        <option value="บางใหญ่">อำเภอบางใหญ่</option>
+                        <option value="บางบัวทอง">อำเภอบางบัวทอง</option>
+                        <option value="ไทรน้อย">อำเภอไทรน้อย</option>
+                        <option value="ปากเกร็ด">อำเภอปากเกร็ด</option>
+                    </optgroup>
+
+                    <optgroup label="ปทุมธานี">
+                        <option value="เมืองปทุมธานี">อำเภอเมืองปทุมธานี</option>
+                        <option value="คลองหลวง">อำเภอคลองหลวง</option>
+                        <option value="ธัญบุรี">อำเภอธัญบุรี</option>
+                        <option value="หนองเสือ">อำเภอหนองเสือ</option>
+                        <option value="ลาดหลุมแก้ว">อำเภอลาดหลุมแก้ว</option>
+                        <option value="ลำลูกกา">อำเภอลำลูกกา</option>
+                        <option value="สามโคก">อำเภอสามโคก</option>
+                    </optgroup>
+
+                    <optgroup label="สมุทรปราการ">
+                        <option value="เมืองสมุทรปราการ">อำเภอเมืองสมุทรปราการ</option>
+                        <option value="บางบ่อ">อำเภอบางบ่อ</option>
+                        <option value="บางพลี">อำเภอบางพลี</option>
+                        <option value="พระประแดง">อำเภอพระประแดง</option>
+                        <option value="พระสมุทรเจดีย์">อำเภอพระสมุทรเจดีย์</option>
+                        <option value="บางเสาธง">อำเภอบางเสาธง</option>
+                    </optgroup>
+
+                    <optgroup label="ภูเก็ต">
+                        <option value="เมืองภูเก็ต">อำเภอเมืองภูเก็ต</option>
+                        <option value="กะทู้">อำเภอกะทู้</option>
+                        <option value="ถลาง">อำเภอถลาง</option>
+                    </optgroup>
+
+                    <optgroup label="กาญจนบุรี">
+                        <option value="เมืองกาญจนบุรี">อำเภอเมืองกาญจนบุรี</option>
+                        <option value="ไทรโยค">อำเภอไทรโยค</option>
+                        <option value="บ่อพลอย">อำเภอบ่อพลอย</option>
+                        <option value="ศรีสวัสดิ์">อำเภอศรีสวัสดิ์</option>
+                        <option value="ท่ามะกา">อำเภอท่ามะกา</option>
+                        <option value="ท่าม่วง">อำเภอท่าม่วง</option>
+                        <option value="ทองผาภูมิ">อำเภอทองผาภูมิ</option>
+                        <option value="สังขละบุรี">อำเภอสังขละบุรี</option>
+                        <option value="พนมทวน">อำเภอพนมทวน</option>
+                        <option value="เลาขวัญ">อำเภอเลาขวัญ</option>
+                        <option value="ด่านมะขามเตี้ย">อำเภอด่านมะขามเตี้ย</option>
+                        <option value="หนองปรือ">อำเภอหนองปรือ</option>
+                        <option value="ห้วยกระเจา">อำเภอห้วยกระเจา</option>
+                    </optgroup>
+
+                    <optgroup label="จันทบุรี">
+                        <option value="เมืองจันทบุรี">อำเภอเมืองจันทบุรี</option>
+                        <option value="ขลุง">อำเภอขลุง</option>
+                        <option value="ท่าใหม่">อำเภอท่าใหม่</option>
+                        <option value="โป่งน้ำร้อน">อำเภอโป่งน้ำร้อน</option>
+                        <option value="มะขาม">อำเภอมะขาม</option>
+                        <option value="แหลมสิงห์">อำเภอแหลมสิงห์</option>
+                        <option value="สอยดาว">อำเภอสอยดาว</option>
+                        <option value="แก่งหางแมว">อำเภอแก่งหางแมว</option>
+                        <option value="นายายอาม">อำเภอนายายอาม</option>
+                        <option value="เขาคิชฌกูฏ">อำเภอเขาคิชฌกูฏ</option>
+                    </optgroup>
+
+                    <optgroup label="ฉะเชิงเทรา">
+                        <option value="เมืองฉะเชิงเทรา">อำเภอเมืองฉะเชิงเทรา</option>
+                        <option value="บางคล้า">อำเภอบางคล้า</option>
+                        <option value="บางน้ำเปรี้ยว">อำเภอบางน้ำเปรี้ยว</option>
+                        <option value="บางปะกง">อำเภอบางปะกง</option>
+                        <option value="บ้านโพธิ์">อำเภอบ้านโพธิ์</option>
+                        <option value="พนมสารคาม">อำเภอพนมสารคาม</option>
+                        <option value="ราชสาส์น">อำเภอราชสาส์น</option>
+                        <option value="สนามชัยเขต">อำเภอสนามชัยเขต</option>
+                        <option value="แปลงยาว">อำเภอแปลงยาว</option>
+                        <option value="ท่าตะเกียบ">อำเภอท่าตะเกียบ</option>
+                        <option value="คลองเขื่อน">อำเภอคลองเขื่อน</option>
+                    </optgroup>
+
+                    <optgroup label="ชลบุรี">
+                        <option value="เมืองชลบุรี">อำเภอเมืองชลบุรี</option>
+                        <option value="บ้านบึง">อำเภอบ้านบึง</option>
+                        <option value="หนองใหญ่">อำเภอหนองใหญ่</option>
+                        <option value="บางละมุง">อำเภอบางละมุง</option>
+                        <option value="พานทอง">อำเภอพานทอง</option>
+                        <option value="พนัสนิคม">อำเภอพนัสนิคม</option>
+                        <option value="ศรีราชา">อำเภอศรีราชา</option>
+                        <option value="เกาะสีชัง">อำเภอเกาะสีชัง</option>
+                        <option value="สัตหีบ">อำเภอสัตหีบ</option>
+                        <option value="บ่อทอง">อำเภอบ่อทอง</option>
+                        <option value="เกาะจันทร์">อำเภอเกาะจันทร์</option>
+                    </optgroup>
+
+                    <optgroup label="ชัยนาท">
+                        <option value="เมืองชัยนาท">อำเภอเมืองชัยนาท</option>
+                        <option value="มโนรมย์">อำเภอมโนรมย์</option>
+                        <option value="วัดสิงห์">อำเภอวัดสิงห์</option>
+                        <option value="สรรพยา">อำเภอสรรพยา</option>
+                        <option value="สรรคบุรี">อำเภอสรรคบุรี</option>
+                        <option value="หันคา">อำเภอหันคา</option>
+                        <option value="หนองมะโมง">อำเภอหนองมะโมง</option>
+                        <option value="เนินขาม">อำเภอเนินขาม</option>
+                    </optgroup>
+
+                    <optgroup label="ตราด">
+                        <option value="เมืองตราด">อำเภอเมืองตราด</option>
+                        <option value="คลองใหญ่">อำเภอคลองใหญ่</option>
+                        <option value="เขาสมิง">อำเภอเขาสมิง</option>
+                        <option value="บ่อไร่">อำเภอบ่อไร่</option>
+                        <option value="แหลมงอบ">อำเภอแหลมงอบ</option>
+                        <option value="เกาะกูด">อำเภอเกาะกูด</option>
+                        <option value="เกาะช้าง">อำเภอเกาะช้าง</option>
+                    </optgroup>
+
+                    <optgroup label="นครนายก">
+                        <option value="เมืองนครนายก">อำเภอเมืองนครนายก</option>
+                        <option value="ปากพลี">อำเภอปากพลี</option>
+                        <option value="บ้านนา">อำเภอบ้านนา</option>
+                        <option value="องครักษ์">อำเภอองครักษ์</option>
+                    </optgroup>
+
+                    <optgroup label="ประจวบคีรีขันธ์">
+                        <option value="เมืองประจวบคีรีขันธ์">อำเภอเมืองประจวบคีรีขันธ์</option>
+                        <option value="กุยบุรี">อำเภอกุยบุรี</option>
+                        <option value="ทับสะแก">อำเภอทับสะแก</option>
+                        <option value="บางสะพาน">อำเภอบางสะพาน</option>
+                        <option value="บางสะพานน้อย">อำเภอบางสะพานน้อย</option>
+                        <option value="ปราณบุรี">อำเภอปราณบุรี</option>
+                        <option value="หัวหิน">อำเภอหัวหิน</option>
+                        <option value="สามร้อยยอด">อำเภอสามร้อยยอด</option>
+                    </optgroup>
+
+                    <optgroup label="ปราจีนบุรี">
+                        <option value="เมืองปราจีนบุรี">อำเภอเมืองปราจีนบุรี</option>
+                        <option value="กบินทร์บุรี">อำเภอกบินทร์บุรี</option>
+                        <option value="นาดี">อำเภอนาดี</option>
+                        <option value="บ้านสร้าง">อำเภอบ้านสร้าง</option>
+                        <option value="ประจันตคาม">อำเภอประจันตคาม</option>
+                        <option value="ศรีมหาโพธิ">อำเภอศรีมหาโพธิ</option>
+                        <option value="ศรีมโหสถ">อำเภอศรีมโหสถ</option>
+                    </optgroup>
+
+                    <optgroup label="พระนครศรีอยุธยา">
+                        <option value="พระนครศรีอยุธยา">อำเภอพระนครศรีอยุธยา</option>
+                        <option value="ท่าเรือ">อำเภอท่าเรือ</option>
+                        <option value="นครหลวง">อำเภอนครหลวง</option>
+                        <option value="บางไทร">อำเภอบางไทร</option>
+                        <option value="บางบาล">อำเภอบางบาล</option>
+                        <option value="บางปะอิน">อำเภอบางปะอิน</option>
+                        <option value="บางปะหัน">อำเภอบางปะหัน</option>
+                        <option value="ผักไห่">อำเภอผักไห่</option>
+                        <option value="ภาชี">อำเภอภาชี</option>
+                        <option value="ลาดบัวหลวง">อำเภอลาดบัวหลวง</option>
+                        <option value="วังน้อย">อำเภอวังน้อย</option>
+                        <option value="เสนา">อำเภอเสนา</option>
+                        <option value="บางซ้าย">อำเภอบางซ้าย</option>
+                        <option value="อุทัย">อำเภออุทัย</option>
+                        <option value="มหาราช">อำเภอมหาราช</option>
+                        <option value="บ้านแพรก">อำเภอบ้านแพรก</option>
+                    </optgroup>
+
+                    <optgroup label="เพชรบุรี">
+                        <option value="เมืองเพชรบุรี">อำเภอเมืองเพชรบุรี</option>
+                        <option value="เขาย้อย">อำเภอเขาย้อย</option>
+                        <option value="หนองหญ้าปล้อง">อำเภอหนองหญ้าปล้อง</option>
+                        <option value="ชะอำ">อำเภอชะอำ</option>
+                        <option value="ท่ายาง">อำเภอท่ายาง</option>
+                        <option value="บ้านลาด">อำเภอบ้านลาด</option>
+                        <option value="บ้านแหลม">อำเภอบ้านแหลม</option>
+                        <option value="แก่งกระจาน">อำเภอแก่งกระจาน</option>
+                    </optgroup>
+
+                    <optgroup label="ระยอง">
+                        <option value="เมืองระยอง">อำเภอเมืองระยอง</option>
+                        <option value="บ้านฉาง">อำเภอบ้านฉาง</option>
+                        <option value="แกลง">อำเภอแกลง</option>
+                        <option value="วังจันทร์">อำเภอวังจันทร์</option>
+                        <option value="บ้านค่าย">อำเภอบ้านค่าย</option>
+                        <option value="ปลวกแดง">อำเภอปลวกแดง</option>
+                        <option value="เขาชะเมา">อำเภอเขาชะเมา</option>
+                        <option value="นิคมพัฒนา">อำเภอนิคมพัฒนา</option>
+                    </optgroup>
+
+                    <optgroup label="ราชบุรี">
+                        <option value="เมืองราชบุรี">อำเภอเมืองราชบุรี</option>
+                        <option value="จอมบึง">อำเภอจอมบึง</option>
+                        <option value="สวนผึ้ง">อำเภอสวนผึ้ง</option>
+                        <option value="ดำเนินสะดวก">อำเภอดำเนินสะดวก</option>
+                        <option value="บ้านโป่ง">อำเภอบ้านโป่ง</option>
+                        <option value="บางแพ">อำเภอบางแพ</option>
+                        <option value="โพธาราม">อำเภอโพธาราม</option>
+                        <option value="ปากท่อ">อำเภอปากท่อ</option>
+                        <option value="วัดเพลง">อำเภอวัดเพลง</option>
+                        <option value="บ้านคา">อำเภอบ้านคา</option>
+                    </optgroup>
+
+                    <optgroup label="ลพบุรี">
+                        <option value="เมืองลพบุรี">อำเภอเมืองลพบุรี</option>
+                        <option value="พัฒนานิคม">อำเภอพัฒนานิคม</option>
+                        <option value="โคกสำโรง">อำเภอโคกสำโรง</option>
+                        <option value="ชัยบาดาล">อำเภอชัยบาดาล</option>
+                        <option value="ท่าวุ้ง">อำเภอท่าวุ้ง</option>
+                        <option value="บ้านหมี่">อำเภอบ้านหมี่</option>
+                        <option value="ท่าหลวง">อำเภอท่าหลวง</option>
+                        <option value="สระโบสถ์">อำเภอสระโบสถ์</option>
+                        <option value="โคกเจริญ">อำเภอโคกเจริญ</option>
+                        <option value="ลำสนธิ">อำเภอลำสนธิ</option>
+                        <option value="หนองม่วง">อำเภอหนองม่วง</option>
+                    </optgroup>
+
+                    <optgroup label="สมุทรสงคราม">
+                        <option value="เมืองสมุทรสงคราม">อำเภอเมืองสมุทรสงคราม</option>
+                        <option value="บางคนที">อำเภอบางคนที</option>
+                        <option value="อัมพวา">อำเภออัมพวา</option>
+                    </optgroup>
+
+                    <optgroup label="สมุทรสาคร">
+                        <option value="เมืองสมุทรสาคร">อำเภอเมืองสมุทรสาคร</option>
+                        <option value="กระทุ่มแบน">อำเภอกระทุ่มแบน</option>
+                        <option value="บ้านแพ้ว">อำเภอบ้านแพ้ว</option>
+                    </optgroup>
+
+                    <optgroup label="สระแก้ว">
+                        <option value="เมืองสระแก้ว">อำเภอเมืองสระแก้ว</option>
+                        <option value="คลองหาด">อำเภอคลองหาด</option>
+                        <option value="ตาพระยา">อำเภอตาพระยา</option>
+                        <option value="วังน้ำเย็น">อำเภอวังน้ำเย็น</option>
+                        <option value="วัฒนานคร">อำเภอวัฒนานคร</option>
+                        <option value="อรัญประเทศ">อำเภออรัญประเทศ</option>
+                        <option value="เขาฉกรรจ์">อำเภอเขาฉกรรจ์</option>
+                        <option value="โคกสูง">อำเภอโคกสูง</option>
+                        <option value="วังสมบูรณ์">อำเภอวังสมบูรณ์</option>
+                    </optgroup>
+
+                    <optgroup label="สระบุรี">
+                        <option value="เมืองสระบุรี">อำเภอเมืองสระบุรี</option>
+                        <option value="แก่งคอย">อำเภอแก่งคอย</option>
+                        <option value="หนองแค">อำเภอหนองแค</option>
+                        <option value="วิหารแดง">อำเภอวิหารแดง</option>
+                        <option value="หนองแซง">อำเภอหนองแซง</option>
+                        <option value="บ้านหมอ">อำเภอบ้านหมอ</option>
+                        <option value="ดอนพุด">อำเภอดอนพุด</option>
+                        <option value="หนองโดน">อำเภอหนองโดน</option>
+                        <option value="พระพุทธบาท">อำเภอพระพุทธบาท</option>
+                        <option value="เสาไห้">อำเภอเสาไห้</option>
+                        <option value="มวกเหล็ก">อำเภอมวกเหล็ก</option>
+                        <option value="วังม่วง">อำเภอวังม่วง</option>
+                        <option value="เฉลิมพระเกียรติ">อำเภอเฉลิมพระเกียรติ</option>
+                    </optgroup>
+
+                    <optgroup label="สิงห์บุรี">
+                        <option value="เมืองสิงห์บุรี">อำเภอเมืองสิงห์บุรี</option>
+                        <option value="บางระจัน">อำเภอบางระจัน</option>
+                        <option value="ค่ายบางระจัน">อำเภอค่ายบางระจัน</option>
+                        <option value="พรหมบุรี">อำเภอพรหมบุรี</option>
+                        <option value="ท่าช้าง">อำเภอท่าช้าง</option>
+
+                    <optgroup label="กำแพงเพชร">
+                        <option value="เมืองกำแพงเพชร">อำเภอเมืองกำแพงเพชร</option>
+                        <option value="ไทรงาม">อำเภอไทรงาม</option>
+                        <option value="คลองลาน">อำเภอคลองลาน</option>
+                        <option value="ขาณุวรลักษบุรี">อำเภอขาณุวรลักษบุรี</option>
+                        <option value="คลองขลุง">อำเภอคลองขลุง</option>
+                        <option value="พรานกระต่าย">อำเภอพรานกระต่าย</option>
+                        <option value="ลานกระบือ">อำเภอลานกระบือ</option>
+                        <option value="ทรายทองวัฒนา">อำเภอทรายทองวัฒนา</option>
+                        <option value="ปางศิลาทอง">อำเภอปางศิลาทอง</option>
+                        <option value="บึงสามัคคี">อำเภอบึงสามัคคี</option>
+                        <option value="โกสัมพีนคร">อำเภอโกสัมพีนคร</option>
+                    </optgroup>
+
+                    <optgroup label="เชียงราย">
+                        <option value="เมืองเชียงราย">อำเภอเมืองเชียงราย</option>
+                        <option value="เวียงชัย">อำเภอเวียงชัย</option>
+                        <option value="เชียงของ">อำเภอเชียงของ</option>
+                        <option value="เทิง">อำเภอเทิง</option>
+                        <option value="พาน">อำเภอพาน</option>
+                        <option value="ป่าแดด">อำเภอป่าแดด</option>
+                        <option value="แม่จัน">อำเภอแม่จัน</option>
+                        <option value="เชียงแสน">อำเภอเชียงแสน</option>
+                        <option value="แม่สาย">อำเภอแม่สาย</option>
+                        <option value="แม่สรวย">อำเภอแม่สรวย</option>
+                        <option value="เวียงป่าเป้า">อำเภอเวียงป่าเป้า</option>
+                        <option value="พญาเม็งราย">อำเภอพญาเม็งราย</option>
+                        <option value="เวียงแก่น">อำเภอเวียงแก่น</option>
+                        <option value="ขุนตาล">อำเภอขุนตาล</option>
+                        <option value="แม่ฟ้าหลวง">อำเภอแม่ฟ้าหลวง</option>
+                        <option value="แม่ลาว">อำเภอแม่ลาว</option>
+                        <option value="เวียงเชียงรุ้ง">อำเภอเวียงเชียงรุ้ง</option>
+                        <option value="ดอยหลวง">อำเภอดอยหลวง</option>
+                    </optgroup>
+
+                    <optgroup label="เชียงใหม่">
+                        <option value="เมืองเชียงใหม่">อำเภอเมืองเชียงใหม่</option>
+                        <option value="จอมทอง">อำเภอจอมทอง</option>
+                        <option value="แม่แจ่ม">อำเภอแม่แจ่ม</option>
+                        <option value="เชียงดาว">อำเภอเชียงดาว</option>
+                        <option value="ดอยสะเก็ด">อำเภอดอยสะเก็ด</option>
+                        <option value="แม่แตง">อำเภอแม่แตง</option>
+                        <option value="แม่ริม">อำเภอแม่ริม</option>
+                        <option value="สะเมิง">อำเภอสะเมิง</option>
+                        <option value="ฝาง">อำเภอฝาง</option>
+                        <option value="แม่อาย">อำเภอแม่อาย</option>
+                        <option value="พร้าว">อำเภอพร้าว</option>
+                        <option value="สันป่าตอง">อำเภอสันป่าตอง</option>
+                        <option value="สันกำแพง">อำเภอสันกำแพง</option>
+                        <option value="สันทราย">อำเภอสันทราย</option>
+                        <option value="หางดง">อำเภอหางดง</option>
+                        <option value="ฮอด">อำเภอฮอด</option>
+                        <option value="ดอยเต่า">อำเภอดอยเต่า</option>
+                        <option value="อมก๋อย">อำเภออมก๋อย</option>
+                        <option value="สารภี">อำเภอสารภี</option>
+                        <option value="เวียงแหง">อำเภอเวียงแหง</option>
+                        <option value="ไชยปราการ">อำเภอไชยปราการ</option>
+                        <option value="แม่วาง">อำเภอแม่วาง</option>
+                        <option value="แม่ออน">อำเภอแม่ออน</option>
+                        <option value="ดอยหล่อ">อำเภอดอยหล่อ</option>
+                        <option value="กัลยาณิวัฒนา">อำเภอกัลยาณิวัฒนา</option>
+                    </optgroup>
+
+                    <optgroup label="ตาก">
+                        <option value="เมืองตาก">อำเภอเมืองตาก</option>
+                        <option value="บ้านตาก">อำเภอบ้านตาก</option>
+                        <option value="สามเงา">อำเภอสามเงา</option>
+                        <option value="แม่ระมาด">อำเภอแม่ระมาด</option>
+                        <option value="ท่าสองยาง">อำเภอท่าสองยาง</option>
+                        <option value="แม่สอด">อำเภอแม่สอด</option>
+                        <option value="พบพระ">อำเภอพบพระ</option>
+                        <option value="อุ้มผาง">อำเภออุ้มผาง</option>
+                        <option value="วังเจ้า">อำเภอวังเจ้า</option>
+                    </optgroup>
+
+                    <optgroup label="นครสวรรค์">
+                        <option value="เมืองนครสวรรค์">อำเภอเมืองนครสวรรค์</option>
+                        <option value="โกรกพระ">อำเภอโกรกพระ</option>
+                        <option value="ชุมแสง">อำเภอชุมแสง</option>
+                        <option value="หนองบัว">อำเภอหนองบัว</option>
+                        <option value="บรรพตพิสัย">อำเภอบรรพตพิสัย</option>
+                        <option value="เก้าเลี้ยว">อำเภอเก้าเลี้ยว</option>
+                        <option value="ตาคลี">อำเภอตาคลี</option>
+                        <option value="ท่าตะโก">อำเภอท่าตะโก</option>
+                        <option value="ไพศาลี">อำเภอไพศาลี</option>
+                        <option value="พยุหะคีรี">อำเภอพยุหะคีรี</option>
+                        <option value="ลาดยาว">อำเภอลาดยาว</option>
+                        <option value="ตากฟ้า">อำเภอตากฟ้า</option>
+                        <option value="แม่วงก์">อำเภอแม่วงก์</option>
+                        <option value="แม่เปิน">อำเภอแม่เปิน</option>
+                        <option value="ชุมตาบง">อำเภอชุมตาบง</option>
+                    </optgroup>
+
+                    <optgroup label="น่าน">
+                        <option value="เมืองน่าน">อำเภอเมืองน่าน</option>
+                        <option value="แม่จริม">อำเภอแม่จริม</option>
+                        <option value="บ้านหลวง">อำเภอบ้านหลวง</option>
+                        <option value="นาน้อย">อำเภอนาน้อย</option>
+                        <option value="ปัว">อำเภอปัว</option>
+                        <option value="ท่าวังผา">อำเภอท่าวังผา</option>
+                        <option value="เวียงสา">อำเภอเวียงสา</option>
+                        <option value="ทุ่งช้าง">อำเภอทุ่งช้าง</option>
+                        <option value="เชียงกลาง">อำเภอเชียงกลาง</option>
+                        <option value="นาหมื่น">อำเภอนาหมื่น</option>
+                        <option value="สันติสุข">อำเภอสันติสุข</option>
+                        <option value="บ่อเกลือ">อำเภอบ่อเกลือ</option>
+                        <option value="สองแคว">อำเภอสองแคว</option>
+                        <option value="ภูเพียง">อำเภอภูเพียง</option>
+                        <option value="เฉลิมพระเกียรติ">อำเภอเฉลิมพระเกียรติ</option>
+                    </optgroup>
+
+                    <optgroup label="พะเยา">
+                        <option value="เมืองพะเยา">อำเภอเมืองพะเยา</option>
+                        <option value="จุน">อำเภอจุน</option>
+                        <option value="เชียงคำ">อำเภอเชียงคำ</option>
+                        <option value="เชียงม่วน">อำเภอเชียงม่วน</option>
+                        <option value="ดอกคำใต้">อำเภอดอกคำใต้</option>
+                        <option value="ปง">อำเภอปง</option>
+                        <option value="แม่ใจ">อำเภอแม่ใจ</option>
+                        <option value="ภูซาง">อำเภอภูซาง</option>
+                        <option value="ภูกามยาว">อำเภอภูกามยาว</option>
+                    </optgroup>
+
+                    <optgroup label="พิจิตร">
+                        <option value="เมืองพิจิตร">อำเภอเมืองพิจิตร</option>
+                        <option value="วังทรายพูน">อำเภอวังทรายพูน</option>
+                        <option value="โพธิ์ประทับช้าง">อำเภอโพธิ์ประทับช้าง</option>
+                        <option value="ตะพานหิน">อำเภอตะพานหิน</option>
+                        <option value="บางมูลนาก">อำเภอบางมูลนาก</option>
+                        <option value="โพทะเล">อำเภอโพทะเล</option>
+                        <option value="สามง่าม">อำเภอสามง่าม</option>
+                        <option value="ทับคล้อ">อำเภอทับคล้อ</option>
+                        <option value="สากเหล็ก">อำเภอสากเหล็ก</option>
+                        <option value="บึงนาราง">อำเภอบึงนาราง</option>
+                        <option value="ดงเจริญ">อำเภอดงเจริญ</option>
+                        <option value="วชิรบารมี">อำเภอวชิรบารมี</option>
+                    </optgroup>
+
+                    <optgroup label="พิษณุโลก">
+                        <option value="เมืองพิษณุโลก">อำเภอเมืองพิษณุโลก</option>
+                        <option value="นครไทย">อำเภอนครไทย</option>
+                        <option value="ชาติตระการ">อำเภอชาติตระการ</option>
+                        <option value="บางระกำ">อำเภอบางระกำ</option>
+                        <option value="บางกระทุ่ม">อำเภอบางกระทุ่ม</option>
+                        <option value="พรหมพิราม">อำเภอพรหมพิราม</option>
+                        <option value="วัดโบสถ์">อำเภอวัดโบสถ์</option>
+                        <option value="วังทอง">อำเภอวังทอง</option>
+                        <option value="เนินมะปราง">อำเภอเนินมะปราง</option>
+                    </optgroup>
+
+                    <optgroup label="เพชรบูรณ์">
+                        <option value="เมืองเพชรบูรณ์">อำเภอเมืองเพชรบูรณ์</option>
+                        <option value="ชนแดน">อำเภอชนแดน</option>
+                        <option value="หล่มสัก">อำเภอหล่มสัก</option>
+                        <option value="หล่มเก่า">อำเภอหล่มเก่า</option>
+                        <option value="วิเชียรบุรี">อำเภอวิเชียรบุรี</option>
+                        <option value="ศรีเทพ">อำเภอศรีเทพ</option>
+                        <option value="หนองไผ่">อำเภอหนองไผ่</option>
+                        <option value="บึงสามพัน">อำเภอบึงสามพัน</option>
+                        <option value="น้ำหนาว">อำเภอน้ำหนาว</option>
+                        <option value="วังโป่ง">อำเภอวังโป่ง</option>
+                        <option value="เขาค้อ">อำเภอเขาค้อ</option>
+                    </optgroup>
+
+                    <optgroup label="แพร่">
+                        <option value="เมืองแพร่">อำเภอเมืองแพร่</option>
+                        <option value="ร้องกวาง">อำเภอร้องกวาง</option>
+                        <option value="ลอง">อำเภอลอง</option>
+                        <option value="สูงเม่น">อำเภอสูงเม่น</option>
+                        <option value="เด่นชัย">อำเภอเด่นชัย</option>
+                        <option value="สอง">อำเภอสอง</option>
+                        <option value="วังชิ้น">อำเภอวังชิ้น</option>
+                        <option value="หนองม่วงไข่">อำเภอหนองม่วงไข่</option>
+                    </optgroup>
+
+                    <optgroup label="แม่ฮ่องสอน">
+                        <option value="เมืองแม่ฮ่องสอน">อำเภอเมืองแม่ฮ่องสอน</option>
+                        <option value="ขุนยวม">อำเภอขุนยวม</option>
+                        <option value="ปาย">อำเภอปาย</option>
+                        <option value="แม่สะเรียง">อำเภอแม่สะเรียง</option>
+                        <option value="แม่ลาน้อย">อำเภอแม่ลาน้อย</option>
+                        <option value="สบเมย">อำเภอสบเมย</option>
+                        <option value="ปางมะผ้า">อำเภอปางมะผ้า</option>
+                    </optgroup>
+
+                    <optgroup label="ลำปาง">
+                        <option value="เมืองลำปาง">อำเภอเมืองลำปาง</option>
+                        <option value="แม่เมาะ">อำเภอแม่เมาะ</option>
+                        <option value="เกาะคา">อำเภอเกาะคา</option>
+                        <option value="เสริมงาม">อำเภอเสริมงาม</option>
+                        <option value="งาว">อำเภองาว</option>
+                        <option value="แจ้ห่ม">อำเภอแจ้ห่ม</option>
+                        <option value="วังเหนือ">อำเภอวังเหนือ</option>
+                        <option value="เถิน">อำเภอเถิน</option>
+                        <option value="แม่พริก">อำเภอแม่พริก</option>
+                        <option value="แม่ทะ">อำเภอแม่ทะ</option>
+                        <option value="สบปราบ">อำเภอสบปราบ</option>
+                        <option value="ห้างฉัตร">อำเภอห้างฉัตร</option>
+                        <option value="เมืองปาน">อำเภอเมืองปาน</option>
+                    </optgroup>
+
+                    <optgroup label="ลำพูน">
+                        <option value="เมืองลำพูน">อำเภอเมืองลำพูน</option>
+                        <option value="แม่ทา">อำเภอแม่ทา</option>
+                        <option value="บ้านโฮ่ง">อำเภอบ้านโฮ่ง</option>
+                        <option value="ลี้">อำเภอลี้</option>
+                        <option value="ทุ่งหัวช้าง">อำเภอทุ่งหัวช้าง</option>
+                        <option value="ป่าซาง">อำเภอป่าซาง</option>
+                        <option value="บ้านธิ">อำเภอบ้านธิ</option>
+                        <option value="เวียงหนองล่อง">อำเภอเวียงหนองล่อง</option>
+                    </optgroup>
+
+                    <optgroup label="สุโขทัย">
+                        <option value="เมืองสุโขทัย">อำเภอเมืองสุโขทัย</option>
+                        <option value="บ้านด่านลานหอย">อำเภอบ้านด่านลานหอย</option>
+                        <option value="คีรีมาศ">อำเภอคีรีมาศ</option>
+                        <option value="กงไกรลาศ">อำเภอกงไกรลาศ</option>
+                        <option value="ศรีสัชนาลัย">อำเภอศรีสัชนาลัย</option>
+                        <option value="ศรีสำโรง">อำเภอศรีสำโรง</option>
+                        <option value="สวรรคโลก">อำเภอสวรรคโลก</option>
+                        <option value="ศรีนคร">อำเภอศรีนคร</option>
+                        <option value="ทุ่งเสลี่ยม">อำเภอทุ่งเสลี่ยม</option>
+                    </optgroup>
+
+                    <optgroup label="อุตรดิตถ์">
+                        <option value="เมืองอุตรดิตถ์">อำเภอเมืองอุตรดิตถ์</option>
+                        <option value="ตรอน">อำเภอตรอน</option>
+                        <option value="ท่าปลา">อำเภอท่าปลา</option>
+                        <option value="น้ำปาด">อำเภอน้ำปาด</option>
+                        <option value="ฟากท่า">อำเภอฟากท่า</option>
+                        <option value="บ้านโคก">อำเภอบ้านโคก</option>
+                        <option value="พิชัย">อำเภอพิชัย</option>
+                        <option value="ลับแล">อำเภอลับแล</option>
+                        <option value="ทองแสนขัน">อำเภอทองแสนขัน</option>
+                    </optgroup>
+
+                    <optgroup label="อุทัยธานี">
+                        <option value="เมืองอุทัยธานี">อำเภอเมืองอุทัยธานี</option>
+                        <option value="ทัพทัน">อำเภอทัพทัน</option>
+                        <option value="สว่างอารมณ์">อำเภอสว่างอารมณ์</option>
+                        <option value="หนองฉาง">อำเภอหนองฉาง</option>
+                        <option value="หนองขาหย่าง">อำเภอหนองขาหย่าง</option>
+                        <option value="บ้านไร่">อำเภอบ้านไร่</option>
+                        <option value="ลานสัก">อำเภอลานสัก</option>
+                        <option value="ห้วยคต">อำเภอห้วยคต</option>
+                    </optgroup>
+
+                    <optgroup label="กาฬสินธุ์">
+                        <option value="เมืองกาฬสินธุ์">อำเภอเมืองกาฬสินธุ์</option>
+                        <option value="นามน">อำเภอนามน</option>
+                        <option value="กมลาไสย">อำเภอกมลาไสย</option>
+                        <option value="ร่องคำ">อำเภอร่องคำ</option>
+                        <option value="กุฉินารายณ์">อำเภอกุฉินารายณ์</option>
+                        <option value="เขาวง">อำเภอเขาวง</option>
+                        <option value="ยางตลาด">อำเภอยางตลาด</option>
+                        <option value="ห้วยเม็ก">อำเภอห้วยเม็ก</option>
+                        <option value="สหัสขันธ์">อำเภอสหัสขันธ์</option>
+                        <option value="คำม่วง">อำเภอคำม่วง</option>
+                        <option value="ท่าคันโท">อำเภอท่าคันโท</option>
+                        <option value="หนองกุงศรี">อำเภอหนองกุงศรี</option>
+                        <option value="สมเด็จ">อำเภอสมเด็จ</option>
+                        <option value="ห้วยผึ้ง">อำเภอห้วยผึ้ง</option>
+                        <option value="สามชัย">อำเภอสามชัย</option>
+                        <option value="นาคู">อำเภอนาคู</option>
+                        <option value="ดอนจาน">อำเภอดอนจาน</option>
+                        <option value="ฆ้องชัย">อำเภอฆ้องชัย</option>
+                    </optgroup>
+
+                    <optgroup label="ขอนแก่น">
+                        <option value="เมืองขอนแก่น">อำเภอเมืองขอนแก่น</option>
+                        <option value="บ้านฝาง">อำเภอบ้านฝาง</option>
+                        <option value="พระยืน">อำเภอพระยืน</option>
+                        <option value="หนองเรือ">อำเภอหนองเรือ</option>
+                        <option value="ชุมแพ">อำเภอชุมแพ</option>
+                        <option value="สีชมพู">อำเภอสีชมพู</option>
+                        <option value="น้ำพอง">อำเภอน้ำพอง</option>
+                        <option value="อุบลรัตน์">อำเภออุบลรัตน์</option>
+                        <option value="กระนวน">อำเภอกระนวน</option>
+                        <option value="บ้านไผ่">อำเภอบ้านไผ่</option>
+                        <option value="เปือยน้อย">อำเภอเปือยน้อย</option>
+                        <option value="พล">อำเภอพล</option>
+                        <option value="แวงใหญ่">อำเภอแวงใหญ่</option>
+                        <option value="แวงน้อย">อำเภอแวงน้อย</option>
+                        <option value="หนองสองห้อง">อำเภอหนองสองห้อง</option>
+                        <option value="ภูเวียง">อำเภอภูเวียง</option>
+                        <option value="มัญจาคีรี">อำเภอมัญจาคีรี</option>
+                        <option value="ชนบท">อำเภอชนบท</option>
+                        <option value="เขาสวนกวาง">อำเภอเขาสวนกวาง</option>
+                        <option value="ภูผาม่าน">อำเภอภูผาม่าน</option>
+                        <option value="ซำสูง">อำเภอซำสูง</option>
+                        <option value="โคกโพธิ์ไชย">อำเภอโคกโพธิ์ไชย</option>
+                        <option value="หนองนาคำ">อำเภอหนองนาคำ</option>
+                        <option value="บ้านแฮด">อำเภอบ้านแฮด</option>
+                        <option value="โนนศิลา">อำเภอโนนศิลา</option>
+                        <option value="เวียงเก่า">อำเภอเวียงเก่า</option>
+                    </optgroup>
+
+                    <optgroup label="ชัยภูมิ">
+                        <option value="เมืองชัยภูมิ">อำเภอเมืองชัยภูมิ</option>
+                        <option value="บ้านเขว้า">อำเภอบ้านเขว้า</option>
+                        <option value="คอนสวรรค์">อำเภอคอนสวรรค์</option>
+                        <option value="เกษตรสมบูรณ์">อำเภอเกษตรสมบูรณ์</option>
+                        <option value="หนองบัวแดง">อำเภอหนองบัวแดง</option>
+                        <option value="จัตุรัส">อำเภอจัตุรัส</option>
+                        <option value="บำเหน็จณรงค์">อำเภอบำเหน็จณรงค์</option>
+                        <option value="หนองบัวระเหว">อำเภอหนองบัวระเหว</option>
+                        <option value="เทพสถิต">อำเภอเทพสถิต</option>
+                        <option value="ภูเขียว">อำเภอภูเขียว</option>
+                        <option value="บ้านแท่น">อำเภอบ้านแท่น</option>
+                        <option value="แก้งคร้อ">อำเภอแก้งคร้อ</option>
+                        <option value="คอนสาร">อำเภอคอนสาร</option>
+                        <option value="ภักดีชุมพล">อำเภอภักดีชุมพล</option>
+                        <option value="เนินสง่า">อำเภอเนินสง่า</option>
+                        <option value="ซับใหญ่">อำเภอซับใหญ่</option>
+                    </optgroup>
+
+                    <optgroup label="นครพนม">
+                        <option value="เมืองนครพนม">อำเภอเมืองนครพนม</option>
+                        <option value="ปลาปาก">อำเภอปลาปาก</option>
+                        <option value="ท่าอุเทน">อำเภอท่าอุเทน</option>
+                        <option value="บ้านแพง">อำเภอบ้านแพง</option>
+                        <option value="ธาตุพนม">อำเภอธาตุพนม</option>
+                        <option value="เรณูนคร">อำเภอเรณูนคร</option>
+                        <option value="นาแก">อำเภอนาแก</option>
+                        <option value="ศรีสงคราม">อำเภอศรีสงคราม</option>
+                        <option value="นาหว้า">อำเภอนาหว้า</option>
+                        <option value="โพนสวรรค์">อำเภอโพนสวรรค์</option>
+                        <option value="นาทม">อำเภอนาทม</option>
+                        <option value="วังยาง">อำเภอวังยาง</option>
+                    </optgroup>
+
+                    <optgroup label="นครราชสีมา">
+                        <option value="เมืองนครราชสีมา">อำเภอเมืองนครราชสีมา</option>
+                        <option value="ครบุรี">อำเภอครบุรี</option>
+                        <option value="เสิงสาง">อำเภอเสิงสาง</option>
+                        <option value="คง">อำเภอคง</option>
+                        <option value="บ้านเหลื่อม">อำเภอบ้านเหลื่อม</option>
+                        <option value="จักราช">อำเภอจักราช</option>
+                        <option value="โชคชัย">อำเภอโชคชัย</option>
+                        <option value="ด่านขุนทด">อำเภอด่านขุนทด</option>
+                        <option value="โนนไทย">อำเภอโนนไทย</option>
+                        <option value="โนนสูง">อำเภอโนนสูง</option>
+                        <option value="ขามสะแกแสง">อำเภอขามสะแกแสง</option>
+                        <option value="บัวใหญ่">อำเภอบัวใหญ่</option>
+                        <option value="ประทาย">อำเภอประทาย</option>
+                        <option value="ปักธงชัย">อำเภอปักธงชัย</option>
+                        <option value="พิมาย">อำเภอพิมาย</option>
+                        <option value="ห้วยแถลง">อำเภอห้วยแถลง</option>
+                        <option value="ชุมพวง">อำเภอชุมพวง</option>
+                        <option value="สูงเนิน">อำเภอสูงเนิน</option>
+                        <option value="ขามทะเลสอ">อำเภอขามทะเลสอ</option>
+                        <option value="สีคิ้ว">อำเภอสีคิ้ว</option>
+                        <option value="ปากช่อง">อำเภอปากช่อง</option>
+                        <option value="หนองบุญมาก">อำเภอหนองบุญมาก</option>
+                        <option value="แก้งสนามนาง">อำเภอแก้งสนามนาง</option>
+                        <option value="โนนแดง">อำเภอโนนแดง</option>
+                        <option value="วังน้ำเขียว">อำเภอวังน้ำเขียว</option>
+                        <option value="เทพารักษ์">อำเภอเทพารักษ์</option>
+                        <option value="เมืองยาง">อำเภอเมืองยาง</option>
+                        <option value="พระทองคำ">อำเภอพระทองคำ</option>
+                        <option value="ลำทะเมนชัย">อำเภอลำทะเมนชัย</option>
+                        <option value="บัวลาย">อำเภอบัวลาย</option>
+                        <option value="สีดา">อำเภอสีดา</option>
+                        <option value="เฉลิมพระเกียรติ">อำเภอเฉลิมพระเกียรติ</option>
+                    </optgroup>
+
+                    <optgroup label="บึงกาฬ">
+                        <option value="เมืองบึงกาฬ">อำเภอเมืองบึงกาฬ</option>
+                        <option value="พรเจริญ">อำเภอพรเจริญ</option>
+                        <option value="โซ่พิสัย">อำเภอโซ่พิสัย</option>
+                        <option value="เซกา">อำเภอเซกา</option>
+                        <option value="ปากคาด">อำเภอปากคาด</option>
+                        <option value="บึงโขงหลง">อำเภอบึงโขงหลง</option>
+                        <option value="ศรีวิไล">อำเภอศรีวิไล</option>
+                        <option value="บุ่งคล้า">อำเภอบุ่งคล้า</option>
+                    </optgroup>
+
+                    <optgroup label="บุรีรัมย์">
+                        <option value="เมืองบุรีรัมย์">อำเภอเมืองบุรีรัมย์</option>
+                        <option value="คูเมือง">อำเภอคูเมือง</option>
+                        <option value="กระสัง">อำเภอกระสัง</option>
+                        <option value="นางรอง">อำเภอนางรอง</option>
+                        <option value="หนองกี่">อำเภอหนองกี่</option>
+                        <option value="ละหานทราย">อำเภอละหานทราย</option>
+                        <option value="ประโคนชัย">อำเภอประโคนชัย</option>
+                        <option value="บ้านกรวด">อำเภอบ้านกรวด</option>
+                        <option value="พุทไธสง">อำเภอพุทไธสง</option>
+                        <option value="ลำปลายมาศ">อำเภอลำปลายมาศ</option>
+                        <option value="สตึก">อำเภอสตึก</option>
+                        <option value="ปะคำ">อำเภอปะคำ</option>
+                        <option value="นาโพธิ์">อำเภอนาโพธิ์</option>
+                        <option value="หนองหงส์">อำเภอหนองหงส์</option>
+                        <option value="พลับพลาชัย">อำเภอพลับพลาชัย</option>
+                        <option value="ห้วยราช">อำเภอห้วยราช</option>
+                        <option value="โนนสุวรรณ">อำเภอโนนสุวรรณ</option>
+                        <option value="ชำนิ">อำเภอชำนิ</option>
+                        <option value="บ้านใหม่ไชยพจน์">อำเภอบ้านใหม่ไชยพจน์</option>
+                        <option value="โนนดินแดง">อำเภอโนนดินแดง</option>
+                        <option value="บ้านด่าน">อำเภอบ้านด่าน</option>
+                        <option value="แคนดง">อำเภอแคนดง</option>
+                        <option value="เฉลิมพระเกียรติ">อำเภอเฉลิมพระเกียรติ</option>
+                    </optgroup>
+
+                    <optgroup label="มหาสารคาม">
+                        <option value="เมืองมหาสารคาม">อำเภอเมืองมหาสารคาม</option>
+                        <option value="แกดำ">อำเภอแกดำ</option>
+                        <option value="โกสุมพิสัย">อำเภอโกสุมพิสัย</option>
+                        <option value="กันทรวิชัย">อำเภอกันทรวิชัย</option>
+                        <option value="เชียงยืน">อำเภอเชียงยืน</option>
+                        <option value="บรบือ">อำเภอบรบือ</option>
+                        <option value="นาเชือก">อำเภอนาเชือก</option>
+                        <option value="พยัคฆภูมิพิสัย">อำเภอพยัคฆภูมิพิสัย</option>
+                        <option value="วาปีปทุม">อำเภอวาปีปทุม</option>
+                        <option value="นาดูน">อำเภอนาดูน</option>
+                        <option value="ยางสีสุราช">อำเภอยางสีสุราช</option>
+                        <option value="กุดรัง">อำเภอกุดรัง</option>
+                        <option value="ชื่นชม">อำเภอชื่นชม</option>
+                    </optgroup>
+
+                    <optgroup label="มุกดาหาร">
+                        <option value="เมืองมุกดาหาร">อำเภอเมืองมุกดาหาร</option>
+                        <option value="นิคมคำสร้อย">อำเภอนิคมคำสร้อย</option>
+                        <option value="ดอนตาล">อำเภอดอนตาล</option>
+                        <option value="ดงหลวง">อำเภอดงหลวง</option>
+                        <option value="คำชะอี">อำเภอคำชะอี</option>
+                        <option value="หว้านใหญ่">อำเภอหว้านใหญ่</option>
+                        <option value="หนองสูง">อำเภอหนองสูง</option>
+                    </optgroup>
+
+                    <optgroup label="ยโสธร">
+                        <option value="เมืองยโสธร">อำเภอเมืองยโสธร</option>
+                        <option value="ทรายมูล">อำเภอทรายมูล</option>
+                        <option value="กุดชุม">อำเภอกุดชุม</option>
+                        <option value="คำเขื่อนแก้ว">อำเภอคำเขื่อนแก้ว</option>
+                        <option value="ป่าติ้ว">อำเภอป่าติ้ว</option>
+                        <option value="มหาชนะชัย">อำเภอมหาชนะชัย</option>
+                        <option value="ค้อวัง">อำเภอค้อวัง</option>
+                        <option value="เลิงนกทา">อำเภอเลิงนกทา</option>
+                        <option value="ไทยเจริญ">อำเภอไทยเจริญ</option>
+                    </optgroup>
+
+                    <optgroup label="ร้อยเอ็ด">
+                        <option value="เมืองร้อยเอ็ด">อำเภอเมืองร้อยเอ็ด</option>
+                        <option value="เกษตรวิสัย">อำเภอเกษตรวิสัย</option>
+                        <option value="ปทุมรัตต์">อำเภอปทุมรัตต์</option>
+                        <option value="จตุรพักตรพิมาน">อำเภอจตุรพักตรพิมาน</option>
+                        <option value="ธวัชบุรี">อำเภอธวัชบุรี</option>
+                        <option value="พนมไพร">อำเภอพนมไพร</option>
+                        <option value="โพนทอง">อำเภอโพนทอง</option>
+                        <option value="โพธิ์ชัย">อำเภอโพธิ์ชัย</option>
+                        <option value="หนองพอก">อำเภอหนองพอก</option>
+                        <option value="เสลภูมิ">อำเภอเสลภูมิ</option>
+                        <option value="สุวรรณภูมิ">อำเภอสุวรรณภูมิ</option>
+                        <option value="เมืองสรวง">อำเภอเมืองสรวง</option>
+                        <option value="โพนทราย">อำเภอโพนทราย</option>
+                        <option value="อาจสามารถ">อำเภออาจสามารถ</option>
+                        <option value="เมยวดี">อำเภอเมยวดี</option>
+                        <option value="ศรีสมเด็จ">อำเภอศรีสมเด็จ</option>
+                        <option value="จังหาร">อำเภอจังหาร</option>
+                        <option value="เชียงขวัญ">อำเภอเชียงขวัญ</option>
+                        <option value="หนองฮี">อำเภอหนองฮี</option>
+                        <option value="ทุ่งเขาหลวง">อำเภอทุ่งเขาหลวง</option>
+                    </optgroup>
+
+                    <optgroup label="เลย">
+                        <option value="เมืองเลย">อำเภอเมืองเลย</option>
+                        <option value="นาด้วง">อำเภอนาด้วง</option>
+                        <option value="เชียงคาน">อำเภอเชียงคาน</option>
+                        <option value="ปากชม">อำเภอปากชม</option>
+                        <option value="ด่านซ้าย">อำเภอด่านซ้าย</option>
+                        <option value="นาแห้ว">อำเภอนาแห้ว</option>
+                        <option value="ภูเรือ">อำเภอภูเรือ</option>
+                        <option value="ท่าลี่">อำเภอท่าลี่</option>
+                        <option value="วังสะพุง">อำเภอวังสะพุง</option>
+                        <option value="ภูกระดึง">อำเภอภูกระดึง</option>
+                        <option value="ภูหลวง">อำเภอภูหลวง</option>
+                        <option value="ผาขาว">อำเภอผาขาว</option>
+                        <option value="เอราวัณ">อำเภอเอราวัณ</option>
+                        <option value="หนองหิน">อำเภอหนองหิน</option>
+                    </optgroup>
+
+                    <optgroup label="ศรีสะเกษ">
+                        <option value="เมืองศรีสะเกษ">อำเภอเมืองศรีสะเกษ</option>
+                        <option value="ยางชุมน้อย">อำเภอยางชุมน้อย</option>
+                        <option value="กันทรารมย์">อำเภอกันทรารมย์</option>
+                        <option value="กันทรลักษ์">อำเภอกันทรลักษ์</option>
+                        <option value="ขุขันธ์">อำเภอขุขันธ์</option>
+                        <option value="ไพรบึง">อำเภอไพรบึง</option>
+                        <option value="ปรางค์กู่">อำเภอปรางค์กู่</option>
+                        <option value="ขุนหาญ">อำเภอขุนหาญ</option>
+                        <option value="ราษีไศล">อำเภอราษีไศล</option>
+                        <option value="อุทุมพรพิสัย">อำเภออุทุมพรพิสัย</option>
+                        <option value="บึงบูรพ์">อำเภอบึงบูรพ์</option>
+                        <option value="ห้วยทับทัน">อำเภอห้วยทับทัน</option>
+                        <option value="โนนคูณ">อำเภอโนนคูณ</option>
+                        <option value="ศรีรัตนะ">อำเภอศรีรัตนะ</option>
+                        <option value="น้ำเกลี้ยง">อำเภอน้ำเกลี้ยง</option>
+                        <option value="วังหิน">อำเภอวังหิน</option>
+                        <option value="ภูสิงห์">อำเภอภูสิงห์</option>
+                        <option value="เมืองจันทร์">อำเภอเมืองจันทร์</option>
+                        <option value="เบญจลักษ์">อำเภอเบญจลักษ์</option>
+                        <option value="พยุห์">อำเภอพยุห์</option>
+                        <option value="โพธิ์ศรีสุวรรณ">อำเภอโพธิ์ศรีสุวรรณ</option>
+                        <option value="ศิลาลาด">อำเภอศิลาลาด</option>
+                    </optgroup>
+
+                    <optgroup label="สกลนคร">
+                        <option value="เมืองสกลนคร">อำเภอเมืองสกลนคร</option>
+                        <option value="กุสุมาลย์">อำเภอกุสุมาลย์</option>
+                        <option value="กุดบาก">อำเภอกุดบาก</option>
+                        <option value="พรรณานิคม">อำเภอพรรณานิคม</option>
+                        <option value="พังโคน">อำเภอพังโคน</option>
+                        <option value="วาริชภูมิ">อำเภอวาริชภูมิ</option>
+                        <option value="นิคมน้ำอูน">อำเภอนิคมน้ำอูน</option>
+                        <option value="วานรนิวาส">อำเภอวานรนิวาส</option>
+                        <option value="คำตากล้า">อำเภอคำตากล้า</option>
+                        <option value="บ้านม่วง">อำเภอบ้านม่วง</option>
+                        <option value="อากาศอำนวย">อำเภออากาศอำนวย</option>
+                        <option value="สว่างแดนดิน">อำเภอสว่างแดนดิน</option>
+                        <option value="ส่องดาว">อำเภอส่องดาว</option>
+                        <option value="เต่างอย">อำเภอเต่างอย</option>
+                        <option value="โคกศรีสุพรรณ">อำเภอโคกศรีสุพรรณ</option>
+                        <option value="เจริญศิลป์">อำเภอเจริญศิลป์</option>
+                        <option value="โพนนาแก้ว">อำเภอโพนนาแก้ว</option>
+                        <option value="ภูพาน">อำเภอภูพาน</option>
+                    </optgroup>
+
+                    <optgroup label="สุรินทร์">
+                        <option value="เมืองสุรินทร์">อำเภอเมืองสุรินทร์</option>
+                        <option value="ชุมพลบุรี">อำเภอชุมพลบุรี</option>
+                        <option value="ท่าตูม">อำเภอท่าตูม</option>
+                        <option value="จอมพระ">อำเภอจอมพระ</option>
+                        <option value="ปราสาท">อำเภอปราสาท</option>
+                        <option value="กาบเชิง">อำเภอกาบเชิง</option>
+                        <option value="รัตนบุรี">อำเภอรัตนบุรี</option>
+                        <option value="สนม">อำเภอสนม</option>
+                        <option value="ศีขรภูมิ">อำเภอศีขรภูมิ</option>
+                        <option value="สังขะ">อำเภอสังขะ</option>
+                        <option value="ลำดวน">อำเภอลำดวน</option>
+                        <option value="สำโรงทาบ">อำเภอสำโรงทาบ</option>
+                        <option value="บัวเชด">อำเภอบัวเชด</option>
+                        <option value="พนมดงรัก">อำเภอพนมดงรัก</option>
+                        <option value="ศรีณรงค์">อำเภอศรีณรงค์</option>
+                        <option value="เขวาสินรินทร์">อำเภอเขวาสินรินทร์</option>
+                        <option value="โนนนารายณ์">อำเภอโนนนารายณ์</option>
+                    </optgroup>
+
+                    <optgroup label="หนองคาย">
+                        <option value="เมืองหนองคาย">อำเภอเมืองหนองคาย</option>
+                        <option value="ท่าบ่อ">อำเภอท่าบ่อ</option>
+                        <option value="โพนพิสัย">อำเภอโพนพิสัย</option>
+                        <option value="ศรีเชียงใหม่">อำเภอศรีเชียงใหม่</option>
+                        <option value="สังคม">อำเภอสังคม</option>
+                        <option value="สระใคร">อำเภอสระใคร</option>
+                        <option value="เฝ้าไร่">อำเภอเฝ้าไร่</option>
+                        <option value="รัตนวาปี">อำเภอรัตนวาปี</option>
+                        <option value="โพธิ์ตาก">อำเภอโพธิ์ตาก</option>
+                    </optgroup>
+
+                    <optgroup label="หนองบัวลำภู">
+                        <option value="เมืองหนองบัวลำภู">อำเภอเมืองหนองบัวลำภู</option>
+                        <option value="นากลาง">อำเภอนากลาง</option>
+                        <option value="โนนสัง">อำเภอโนนสัง</option>
+                        <option value="ศรีบุญเรือง">อำเภอศรีบุญเรือง</option>
+                        <option value="สุวรรณคูหา">อำเภอสุวรรณคูหา</option>
+                        <option value="นาวัง">อำเภอนาวัง</option>
+                    </optgroup>
+
+                    <optgroup label="อำนาจเจริญ">
+                        <option value="เมืองอำนาจเจริญ">อำเภอเมืองอำนาจเจริญ</option>
+                        <option value="ชานุมาน">อำเภอชานุมาน</option>
+                        <option value="ปทุมราชวงศา">อำเภอปทุมราชวงศา</option>
+                        <option value="พนา">อำเภอพนา</option>
+                        <option value="เสนางคนิคม">อำเภอเสนางคนิคม</option>
+                        <option value="หัวตะพาน">อำเภอหัวตะพาน</option>
+                        <option value="ลืออำนาจ">อำเภอลืออำนาจ</option>
+                    </optgroup>
+
+                    <optgroup label="อุดรธานี">
+                        <option value="เมืองอุดรธานี">อำเภอเมืองอุดรธานี</option>
+                        <option value="กุดจับ">อำเภอกุดจับ</option>
+                        <option value="หนองวัวซอ">อำเภอหนองวัวซอ</option>
+                        <option value="กุมภวาปี">อำเภอกุมภวาปี</option>
+                        <option value="โนนสะอาด">อำเภอโนนสะอาด</option>
+                        <option value="หนองหาน">อำเภอหนองหาน</option>
+                        <option value="ทุ่งฝน">อำเภอทุ่งฝน</option>
+                        <option value="ไชยวาน">อำเภอไชยวาน</option>
+                        <option value="ศรีธาตุ">อำเภอศรีธาตุ</option>
+                        <option value="วังสามหมอ">อำเภอวังสามหมอ</option>
+                        <option value="บ้านดุง">อำเภอบ้านดุง</option>
+                        <option value="บ้านผือ">อำเภอบ้านผือ</option>
+                        <option value="น้ำโสม">อำเภอน้ำโสม</option>
+                        <option value="เพ็ญ">อำเภอเพ็ญ</option>
+                        <option value="สร้างคอม">อำเภอสร้างคอม</option>
+                        <option value="หนองแสง">อำเภอหนองแสง</option>
+                        <option value="นายูง">อำเภอนายูง</option>
+                        <option value="พิบูลย์รักษ์">อำเภอพิบูลย์รักษ์</option>
+                        <option value="กู่แก้ว">อำเภอกู่แก้ว</option>
+                        <option value="ประจักษ์ศิลปาคม">อำเภอประจักษ์ศิลปาคม</option>
+                    </optgroup>
+
+                    <optgroup label="อุบลราชธานี">
+                        <option value="เมืองอุบลราชธานี">อำเภอเมืองอุบลราชธานี</option>
+                        <option value="ศรีเมืองใหม่">อำเภอศรีเมืองใหม่</option>
+                        <option value="โขงเจียม">อำเภอโขงเจียม</option>
+                        <option value="เขื่องใน">อำเภอเขื่องใน</option>
+                        <option value="เขมราฐ">อำเภอเขมราฐ</option>
+                        <option value="เดชอุดม">อำเภอเดชอุดม</option>
+                        <option value="นาจะหลวย">อำเภอนาจะหลวย</option>
+                        <option value="น้ำยืน">อำเภอน้ำยืน</option>
+                        <option value="บุณฑริก">อำเภอบุณฑริก</option>
+                        <option value="ตระการพืชผล">อำเภอตระการพืชผล</option>
+                        <option value="กุดข้าวปุ้น">อำเภอกุดข้าวปุ้น</option>
+                        <option value="ม่วงสามสิบ">อำเภอม่วงสามสิบ</option>
+                        <option value="วารินชำราบ">อำเภอวารินชำราบ</option>
+                        <option value="พิบูลมังสาหาร">อำเภอพิบูลมังสาหาร</option>
+                        <option value="ตาลสุม">อำเภอตาลสุม</option>
+                        <option value="โพธิ์ไทร">อำเภอโพธิ์ไทร</option>
+                        <option value="สำโรง">อำเภอสำโรง</option>
+                        <option value="ดอนมดแดง">อำเภอดอนมดแดง</option>
+                        <option value="สิรินธร">อำเภอสิรินธร</option>
+                        <option value="ทุ่งศรีอุดม">อำเภอทุ่งศรีอุดม</option>
+                        <option value="นาเยีย">อำเภอนาเยีย</option>
+                        <option value="นาตาล">อำเภอนาตาล</option>
+                        <option value="เหล่าเสือโก้ก">อำเภอเหล่าเสือโก้ก</option>
+                        <option value="สว่างวีระวงศ์">อำเภอสว่างวีระวงศ์</option>
+                        <option value="น้ำขุ่น">อำเภอน้ำขุ่น</option>
+                    </optgroup>
+
+                    <optgroup label="ชุมพร">
+                        <option value="เมืองชุมพร">อำเภอเมืองชุมพร</option>
+                        <option value="ท่าแซะ">อำเภอท่าแซะ</option>
+                        <option value="ปะทิว">อำเภอปะทิว</option>
+                        <option value="หลังสวน">อำเภอหลังสวน</option>
+                        <option value="ละแม">อำเภอละแม</option>
+                        <option value="พะโต๊ะ">อำเภอพะโต๊ะ</option>
+                        <option value="สวี">อำเภอสวี</option>
+                        <option value="ทุ่งตะโก">อำเภอทุ่งตะโก</option>
+                    </optgroup>
+
+                    <optgroup label="ตรัง">
+                        <option value="เมืองตรัง">อำเภอเมืองตรัง</option>
+                        <option value="กันตัง">อำเภอกันตัง</option>
+                        <option value="ย่านตาขาว">อำเภอย่านตาขาว</option>
+                        <option value="ปะเหลียน">อำเภอปะเหลียน</option>
+                        <option value="สิเกา">อำเภอสิเกา</option>
+                        <option value="ห้วยยอด">อำเภอห้วยยอด</option>
+                        <option value="วังวิเศษ">อำเภอวังวิเศษ</option>
+                        <option value="นาโยง">อำเภอนาโยง</option>
+                        <option value="รัษฎา">อำเภอรัษฎา</option>
+                        <option value="หาดสำราญ">อำเภอหาดสำราญ</option>
+                    </optgroup>
+
+                    <optgroup label="นครศรีธรรมราช">
+                        <option value="เมืองนครศรีธรรมราช">อำเภอเมืองนครศรีธรรมราช</option>
+                        <option value="พรหมคีรี">อำเภอพรหมคีรี</option>
+                        <option value="ลานสกา">อำเภอลานสกา</option>
+                        <option value="ฉวาง">อำเภอฉวาง</option>
+                        <option value="พิปูน">อำเภอพิปูน</option>
+                        <option value="เชียรใหญ่">อำเภอเชียรใหญ่</option>
+                        <option value="ชะอวด">อำเภอชะอวด</option>
+                        <option value="ท่าศาลา">อำเภอท่าศาลา</option>
+                        <option value="ทุ่งสง">อำเภอทุ่งสง</option>
+                        <option value="นาบอน">อำเภอนาบอน</option>
+                        <option value="ทุ่งใหญ่">อำเภอทุ่งใหญ่</option>
+                        <option value="ปากพนัง">อำเภอปากพนัง</option>
+                        <option value="ร่อนพิบูลย์">อำเภอร่อนพิบูลย์</option>
+                        <option value="สิชล">อำเภอสิชล</option>
+                        <option value="ขนอม">อำเภอขนอม</option>
+                        <option value="หัวไทร">อำเภอหัวไทร</option>
+                        <option value="บางขัน">อำเภอบางขัน</option>
+                        <option value="ถ้ำพรรณรา">อำเภอถ้ำพรรณรา</option>
+                        <option value="จุฬาภรณ์">อำเภอจุฬาภรณ์</option>
+                        <option value="พระพรหม">อำเภอพระพรหม</option>
+                        <option value="นบพิตำ">อำเภอนบพิตำ</option>
+                        <option value="ช้างกลาง">อำเภอช้างกลาง</option>
+                        <option value="เฉลิมพระเกียรติ">อำเภอเฉลิมพระเกียรติ</option>
+                    </optgroup>
+
+                    <optgroup label="นราธิวาส">
+                        <option value="เมืองนราธิวาส">อำเภอเมืองนราธิวาส</option>
+                        <option value="ตากใบ">อำเภอตากใบ</option>
+                        <option value="บาเจาะ">อำเภอบาเจาะ</option>
+                        <option value="ยี่งอ">อำเภอยี่งอ</option>
+                        <option value="ระแงะ">อำเภอระแงะ</option>
+                        <option value="รือเสาะ">อำเภอรือเสาะ</option>
+                        <option value="ศรีสาคร">อำเภอศรีสาคร</option>
+                        <option value="แว้ง">อำเภอแว้ง</option>
+                        <option value="สุคิริน">อำเภอสุคิริน</option>
+                        <option value="สุไหงโก-ลก">อำเภอสุไหงโก-ลก</option>
+                        <option value="สุไหงปาดี">อำเภอสุไหงปาดี</option>
+                        <option value="จะแนะ">อำเภอจะแนะ</option>
+                        <option value="เจาะไอร้อง">อำเภอเจาะไอร้อง</option>
+                    </optgroup>
+
+                    <optgroup label="ปัตตานี">
+                        <option value="เมืองปัตตานี">อำเภอเมืองปัตตานี</option>
+                        <option value="โคกโพธิ์">อำเภอโคกโพธิ์</option>
+                        <option value="หนองจิก">อำเภอหนองจิก</option>
+                        <option value="ปะนาเระ">อำเภอปะนาเระ</option>
+                        <option value="มายอ">อำเภอมายอ</option>
+                        <option value="ทุ่งยางแดง">อำเภอทุ่งยางแดง</option>
+                        <option value="สายบุรี">อำเภอสายบุรี</option>
+                        <option value="ไม้แก่น">อำเภอไม้แก่น</option>
+                        <option value="ยะหริ่ง">อำเภอยะหริ่ง</option>
+                        <option value="ยะรัง">อำเภอยะรัง</option>
+                        <option value="กะพ้อ">อำเภอกะพ้อ</option>
+                        <option value="แม่ลาน">อำเภอแม่ลาน</option>
+                    </optgroup>
+
+                    <optgroup label="พังงา">
+                        <option value="เมืองพังงา">อำเภอเมืองพังงา</option>
+                        <option value="เกาะยาว">อำเภอเกาะยาว</option>
+                        <option value="กะปง">อำเภอกะปง</option>
+                        <option value="ตะกั่วทุ่ง">อำเภอตะกั่วทุ่ง</option>
+                        <option value="ตะกั่วป่า">อำเภอตะกั่วป่า</option>
+                        <option value="คุระบุรี">อำเภอคุระบุรี</option>
+                        <option value="ทับปุด">อำเภอทับปุด</option>
+                        <option value="ท้ายเหมือง">อำเภอท้ายเหมือง</option>
+                    </optgroup>
+
+                    <optgroup label="พัทลุง">
+                        <option value="เมืองพัทลุง">อำเภอเมืองพัทลุง</option>
+                        <option value="กงหรา">อำเภอกงหรา</option>
+                        <option value="เขาชัยสน">อำเภอเขาชัยสน</option>
+                        <option value="ตะโหมด">อำเภอตะโหมด</option>
+                        <option value="ควนขนุน">อำเภอควนขนุน</option>
+                        <option value="ปากพะยูน">อำเภอปากพะยูน</option>
+                        <option value="ศรีบรรพต">อำเภอศรีบรรพต</option>
+                        <option value="ป่าบอน">อำเภอป่าบอน</option>
+                        <option value="บางแก้ว">อำเภอบางแก้ว</option>
+                        <option value="ป่าพะยอม">อำเภอป่าพะยอม</option>
+                        <option value="ศรีนครินทร์">อำเภอศรีนครินทร์</option>
+                    </optgroup>
+
+                    <optgroup label="ยะลา">
+                        <option value="เมืองยะลา">อำเภอเมืองยะลา</option>
+                        <option value="เบตง">อำเภอเบตง</option>
+                        <option value="บันนังสตา">อำเภอบันนังสตา</option>
+                        <option value="ธารโต">อำเภอธารโต</option>
+                        <option value="ยะหา">อำเภอยะหา</option>
+                        <option value="รามัน">อำเภอรามัน</option>
+                        <option value="กาบัง">อำเภอกาบัง</option>
+                        <option value="กรงปินัง">อำเภอกรงปินัง</option>
+                    </optgroup>
+
+                    <optgroup label="ระนอง">
+                        <option value="เมืองระนอง">อำเภอเมืองระนอง</option>
+                        <option value="ละอุ่น">อำเภอละอุ่น</option>
+                        <option value="กะเปอร์">อำเภอกะเปอร์</option>
+                        <option value="กระบุรี">อำเภอกระบุรี</option>
+                        <option value="สุขสำราญ">อำเภอสุขสำราญ</option>
+                    </optgroup>
+
+                    <optgroup label="สงขลา">
+                        <option value="เมืองสงขลา">อำเภอเมืองสงขลา</option>
+                        <option value="สทิงพระ">อำเภอสทิงพระ</option>
+                        <option value="จะนะ">อำเภอจะนะ</option>
+                        <option value="นาทวี">อำเภอนาทวี</option>
+                        <option value="เทพา">อำเภอเทพา</option>
+                        <option value="สะบ้าย้อย">อำเภอสะบ้าย้อย</option>
+                        <option value="ระโนด">อำเภอระโนด</option>
+                        <option value="กระแสสินธุ์">อำเภอกระแสสินธุ์</option>
+                        <option value="รัตภูมิ">อำเภอรัตภูมิ</option>
+                        <option value="สะเดา">อำเภอสะเดา</option>
+                        <option value="หาดใหญ่">อำเภอหาดใหญ่</option>
+                        <option value="นาหม่อม">อำเภอนาหม่อม</option>
+                        <option value="ควนเนียง">อำเภอควนเนียง</option>
+                        <option value="บางกล่ำ">อำเภอบางกล่ำ</option>
+                        <option value="สิงหนคร">อำเภอสิงหนคร</option>
+                        <option value="คลองหอยโข่ง">อำเภอคลองหอยโข่ง</option>
+                    </optgroup>
+
+                    <optgroup label="สตูล">
+                        <option value="เมืองสตูล">อำเภอเมืองสตูล</option>
+                        <option value="ควนโดน">อำเภอควนโดน</option>
+                        <option value="ควนกาหลง">อำเภอควนกาหลง</option>
+                        <option value="ท่าแพ">อำเภอท่าแพ</option>
+                        <option value="ละงู">อำเภอละงู</option>
+                        <option value="ทุ่งหว้า">อำเภอทุ่งหว้า</option>
+                        <option value="มะนัง">อำเภอมะนัง</option>
+                    </optgroup>
+
+                    <optgroup label="สุราษฎร์ธานี">
+                        <option value="เมืองสุราษฎร์ธานี">อำเภอเมืองสุราษฎร์ธานี</option>
+                        <option value="กาญจนดิษฐ์">อำเภอกาญจนดิษฐ์</option>
+                        <option value="ดอนสัก">อำเภอดอนสัก</option>
+                        <option value="เกาะสมุย">อำเภอเกาะสมุย</option>
+                        <option value="เกาะพะงัน">อำเภอเกาะพะงัน</option>
+                        <option value="ไชยา">อำเภอไชยา</option>
+                        <option value="ท่าชนะ">อำเภอท่าชนะ</option>
+                        <option value="คีรีรัฐนิคม">อำเภอคีรีรัฐนิคม</option>
+                        <option value="บ้านตาขุน">อำเภอบ้านตาขุน</option>
+                        <option value="พนม">อำเภอพนม</option>
+                        <option value="ท่าฉาง">อำเภอท่าฉาง</option>
+                        <option value="บ้านนาสาร">อำเภอบ้านนาสาร</option>
+                        <option value="บ้านนาเดิม">อำเภอบ้านนาเดิม</option>
+                        <option value="เคียนซา">อำเภอเคียนซา</option>
+                        <option value="เวียงสระ">อำเภอเวียงสระ</option>
+                        <option value="พระแสง">อำเภอพระแสง</option>
+                        <option value="พุนพิน">อำเภอพุนพิน</option>
+                        <option value="ชัยบุรี">อำเภอชัยบุรี</option>
+                        <option value="วิภาวดี">อำเภอวิภาวดี</option>
+                    </optgroup>
+
+                </select>
+            </p>
+
+            <p>
+                <label for="tel">โทรศัพท์ / Telephone No.:</label><br>
+                <input type="tel" id="tel" name="tel">
+            </p>
+
+            <p>
+                <label for="mobile">โทรศัพท์มือถือ / Mobile No.:</label><br>
+                <input type="tel" id="mobile" name="mobile" required>
+            </p>
+
+            <p>
+                <label for="fax">โทรสาร / Fax No.:</label><br>
+                <input type="tel" id="fax" name="fax">
+            </p>
+
+            <p>
+                <label for="email">อีเมล์ / E-mail Address:</label><br>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+            </p>
+
+            <p>
+                <button type="submit">บันทึกข้อมูล / Submit</button>
+                <button type="reset">ล้างข้อมูล / Reset</button>
+            </p>
+        </fieldset>
+    </form>
+
+</body>
+
+</html>
